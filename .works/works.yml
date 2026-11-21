@@ -1,18 +1,22 @@
-company_name: "Awesome Changelog Tools"
+company_name: Awesome Changelog Tools
 content_table: true
 item_name: Item
 items_name: Items
 paging_mode: paging
 copyright_year: 2026
-name: "Awesome Changelog Tools"
-initial_prompt: "A curated directory of changelog, release-notes and in-app announcement tools, plus open-source changelog generators. Include products such as Beamer, Headway, LaunchNotes, AnnounceKit, Featurebase, Canny, Productlane, Frill, git-cliff, Changesets, release-please, conventional-changelog, plus other notable commercial and open-source options. Categories: Changelog & Release-Notes SaaS, In-App Announcement Widgets, Public Roadmaps, Open-Source Generators, Release Automation, Email Product Updates. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations."
-providers:
-  ai: openrouter
-  search: tavily
-  pipeline: agent-pipeline
-  contentExtractor: local-content-extractor
-website_repo: "ever-works/awesome-changelog-tools-website"
-company_website: "https://changelog-tools.ever.works"
+name: Awesome Changelog Tools
+initial_prompt: "A curated directory of changelog, release-notes and in-app
+  announcement tools, plus open-source changelog generators. Include products
+  such as Beamer, Headway, LaunchNotes, AnnounceKit, Featurebase, Canny,
+  Productlane, Frill, git-cliff, Changesets, release-please,
+  conventional-changelog, plus other notable commercial and open-source options.
+  Categories: Changelog & Release-Notes SaaS, In-App Announcement Widgets,
+  Public Roadmaps, Open-Source Generators, Release Automation, Email Product
+  Updates. For every item capture the official website, a short factual
+  description, pricing model (free, freemium, paid, open source), deployment
+  (cloud or self-hosted), key features and integrations."
+website_repo: ever-works/awesome-changelog-tools-website
+company_website: https://changelog-tools.ever.works
 settings:
   categories_enabled: true
   companies_enabled: true
@@ -29,3 +33,5 @@ custom_menu:
   header: []
   footer: []
 version: 0.1.0
+activity_sync:
+  mode: pull
