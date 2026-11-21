@@ -1,0 +1,12 @@
+name: "Featurebase"
+description: "Featurebase combines changelog publishing, feedback collection, and public roadmaps in one platform. It includes an in-app widget and email update options. The product offers a free plan and paid tiers."
+source_url: "https://featurebase.app/"
+category: "Changelog & Release-Notes SaaS"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+  - "public-roadmap"
+icon_url: "https://icons.duckduckgo.com/ip3/featurebase.app.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://featurebase.app/>\n"
+updated_at: "2026-11-21 04:49"

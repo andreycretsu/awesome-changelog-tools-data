@@ -1,0 +1,12 @@
+- id: changelog-and-release-notes-saas
+  name: "Changelog & Release-Notes SaaS"
+- id: in-app-announcement-widgets
+  name: "In-App Announcement Widgets"
+- id: public-roadmaps
+  name: "Public Roadmaps"
+- id: open-source-generators
+  name: "Open-Source Generators"
+- id: release-automation
+  name: "Release Automation"
+- id: email-product-updates
+  name: "Email Product Updates"

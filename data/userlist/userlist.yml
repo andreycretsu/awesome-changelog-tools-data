@@ -1,0 +1,12 @@
+name: "Userlist"
+description: "Userlist is an email and in-app messaging platform for SaaS product updates. It supports behavior-based campaigns, release announcements, and user segmentation. Pricing is paid with a free trial."
+source_url: "https://userlist.com/"
+category: "Email Product Updates"
+tags:
+  - "paid"
+  - "email"
+  - "in-app"
+  - "saas"
+icon_url: "https://icons.duckduckgo.com/ip3/userlist.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://userlist.com/>\n"
+updated_at: "2026-11-21 04:49"

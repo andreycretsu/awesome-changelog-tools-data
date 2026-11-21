@@ -1,0 +1,12 @@
+name: "Changelogfy"
+description: "Changelogfy is a changelog and product update platform with an embeddable widget. It supports changelog pages, user notifications, and release tracking. The service offers free and paid plans."
+source_url: "https://changelogfy.com/"
+category: "Changelog & Release-Notes SaaS"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "in-app"
+  - "changelog"
+icon_url: "https://icons.duckduckgo.com/ip3/changelogfy.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://changelogfy.com/>\n"
+updated_at: "2026-11-21 04:49"

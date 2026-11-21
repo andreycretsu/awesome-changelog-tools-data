@@ -1,0 +1,12 @@
+name: "Nolt"
+description: "Nolt is a feedback and roadmap tool that includes changelog functionality. Teams can collect ideas, prioritize features, and announce releases on public boards. Pricing is paid with a free trial."
+source_url: "https://nolt.io/"
+category: "Public Roadmaps"
+tags:
+  - "paid"
+  - "feedback"
+  - "roadmap"
+  - "voting"
+icon_url: "https://icons.duckduckgo.com/ip3/nolt.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://nolt.io/>\n"
+updated_at: "2026-11-21 04:49"

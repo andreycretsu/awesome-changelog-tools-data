@@ -1,0 +1,12 @@
+name: "git-cliff"
+description: "git-cliff is a highly customizable changelog generator that follows conventional commit specifications. It generates changelog files from Git history and supports custom commit parsers. The project is open source and self-hosted."
+source_url: "https://github.com/orhun/git-cliff"
+category: "Open-Source Generators"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "cli"
+  - "git"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/orhun/git-cliff>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-11-21 04:49"

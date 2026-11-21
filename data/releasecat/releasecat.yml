@@ -1,0 +1,12 @@
+name: "ReleaseCat"
+description: "ReleaseCat is a hosted changelog and release notes service for software teams. It offers a public changelog page, in-app widget, and email subscriptions. Pricing includes a free plan and paid tiers."
+source_url: "https://releasecat.com/"
+category: "Changelog & Release-Notes SaaS"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "api"
+  - "changelog"
+icon_url: "https://icons.duckduckgo.com/ip3/releasecat.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://releasecat.com/>\n"
+updated_at: "2026-11-21 04:49"

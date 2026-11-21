@@ -1,0 +1,50 @@
+- id: paid
+  name: "Paid"
+- id: api
+  name: "API"
+- id: in-app
+  name: "In-App"
+- id: changelog
+  name: "Changelog"
+- id: freemium
+  name: "Freemium"
+- id: free-plan
+  name: "Free Plan"
+- id: enterprise
+  name: "Enterprise"
+- id: public-roadmap
+  name: "Public Roadmap"
+- id: feedback
+  name: "Feedback"
+- id: roadmap
+  name: "Roadmap"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: cli
+  name: "CLI"
+- id: git
+  name: "Git"
+- id: javascript
+  name: "JavaScript"
+- id: monorepo
+  name: "Monorepo"
+- id: automation
+  name: "Automation"
+- id: google
+  name: "Google"
+- id: node-js
+  name: "Node.js"
+- id: conventional-commits
+  name: "Conventional Commits"
+- id: voting
+  name: "Voting"
+- id: ci-cd
+  name: "CI/CD"
+- id: email
+  name: "Email"
+- id: saas
+  name: "SaaS"
+- id: onboarding
+  name: "Onboarding"
